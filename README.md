@@ -62,3 +62,7 @@ python3 scripts/checkup.py --root ~/某个项目   # 再加查一个项目文件
 ## 许可
 
 MIT。来自视频《用 AI 会泄密吗？》。
+
+## 作者
+
+不正常老师。在抖音、B站、视频号、小红书、YouTube 搜「不正常老师」能看到这期视频。我送的其他 skill 和提示词都在[资料总目录](https://github.com/changkun831019)。
